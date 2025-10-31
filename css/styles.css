@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f1f8;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: #333;
+}
+
+p,
+label {
+  color: #444;
+}
+
+input {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+input[type="text"],
+input[type="namber"],
+input[type="date"],
+input[type="file"],
+textarea {
+  width: 400px;
+}
+
+textarea {
+  padding: 10px 5px;
+}
+
+.header {
+  height: 160px;
+  padding: 20px;
+  background-color: #673ab7;
+}
+
+.header h3 {
+  color: #fff;
+  margin-top: 0;
+}
+
+.form-container {
+  background-color: #fdfdfd;
+  width: 60%;
+  margin: 0 auto;
+  position: relative;
+  top: -62px;
+}
+
+.form-header {
+  border-bottom: 1px solid #f0e5e5;
+  height: 45px;
+}
+
+.form-header p {
+  color: #673ab7;
+  border-bottom: 2px solid #673ab7;
+  width: 100px;
+  text-align: center;
+  margin: 0 auto;
+  text-transform: uppercase;
+  height: 45px;
+  line-height: 45px;
+}
+
+.form-body {
+  padding: 30px;
+}
+
+.form-title {
+  margin-bottom: 15px;
+}
+
+.form-body p {
+  margin-bottom: 20px;
+}
+
+.required-field {
+  color: #d80835;
+}
+
+.box-input {
+  margin-bottom: 35px;
+}
+
+.block {
+  display: block;
+}
+
+.optional-box {
+  display: inline-block;
+  margin: 0 30px 30px 0;
+}
+
+.optional-list li {
+  list-style: none;
+  margin-bottom: 6px;
+}
+
+.box-input p {
+  margin-bottom: 15px;
+}
+
+.btn-submit {
+  background-color: #673ab7;
+  color: #fff;
+  border: 2px solid transparent;
+  width: 150px;
+  height: 40px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: 0.5s;
+}
+
+.btn-submit:hover {
+  background-color: #faf8f8;
+  border-color: #673ab7;
+  color: #673ab7;
+}
+
+/* Responsive  Tablets (largura ate 900px)*/
+@media (max-width: 900px) {
+  .form-container {
+    width: 90%;
+    top: -40px;
+  }
+}
+input[type="text"],
+input[type="namber"],
+input[type="date"],
+input[type="file"],
+textarea {
+  width: 100%;
+}
+
+.box-input {
+  width: 100%;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.optional-box {
+  display: block;
+  margin-bottom: 0 0 20px 0;
+  width: 100%;
+}
+
+.optional-list {
+  columns: 2;
+  -webkit-columns: 2 10px;
+  -moz-columns: 2 10px;
+  columns: 2 10px;
+  width: 100%;
+}
+.optional-list li {
+  margin-bottom: 10px;
+}
+
+.btn-submit {
+  width: 100%;
+}
+
+.form-body {
+  padding: 20px;
+}
+
+/* Responsive  Celular (largura ate 600px)*/
+@media (max-width: 600px) {
+  .form-container {
+    width: 100%;
+    top: 10;
+    border-radius: 10px;
+  }
+
+  .header {
+    height: 120px;
+    padding: 10px;
+    text-align: center;
+  }
+  .header h3 {
+    font-size: 20px;
+    margin-top: 10px;
+  }
+ .form-header p {
+    width: 20%;
+    font-size: 18px;
+    height: 35px;
+    line-height: 35px;
+  }
+
+ .form-body h1 {
+    font-size: 2.4rem;
+  }
+
+ .form-body {
+    padding: 15px;
+  }
+
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  input[type="file"],
+  textarea {
+    width: 100%;
+  }
+
+ .form-container {
+    width: 95%;
+    top: -20px;
+  }
+
+ .optional-list {
+    columns: 1;
+    -webkit-columns: 1;
+    -moz-columns: 1;
+  }
+}
+.optional-list li {
+    width: 100%;
+    margin-bottom: 10px;
+  } 
+    .btn-submit {
+        width: 100%;
+        height: 35px;
+    }
